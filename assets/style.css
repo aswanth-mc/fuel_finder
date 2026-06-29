@@ -90,7 +90,7 @@ body {
    Map
 ========================== */
 
-.map-section {
+.map {
     width: 100%;
     height: 100%;
 }
@@ -218,6 +218,31 @@ body {
 
 #navigate-btn:hover {
     background: #1d4ed8;
+}
+
+
+/* ==========================
+   Leaflet
+========================== */
+
+.leaflet-container {
+    width: 100%;
+    height: 100%;
+    font-family: "Inter", sans-serif;
+}
+
+.leaflet-control-zoom {
+    border: none !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,.15);
+}
+
+.leaflet-control-zoom a {
+    width: 38px !important;
+    height: 38px !important;
+    line-height: 38px !important;
+    font-size: 18px !important;
 }
 
 /* ==========================
